@@ -214,6 +214,17 @@ body{font-size:1rem}
 .final-texto p{font-size:clamp(1.15rem,1.45vw,1.35rem);max-width:30rem;line-height:1.6;text-wrap:balance}
 .final-foto{width:100%;justify-self:center;margin:0}
 }
+/* botão da reabilitação no mesmo eixo dos cartões (pula a coluna das bolinhas) */
+.reab-acao{padding-left:62px;box-sizing:border-box}
+/* Maps e Waze centralizados em relação ao texto de cima */
+.local-acoes{justify-content:center;align-items:center;max-width:30.5rem}
+@media (max-width:860px){.local-acoes{max-width:none;width:100%}}
+/* localização: bloco de texto todo centralizado */
+#localizacao .local>div:first-child{display:flex;flex-direction:column;align-items:center;text-align:center}
+#localizacao .local>div:first-child>*{margin-left:auto;margin-right:auto;text-wrap:balance}
+#localizacao .local>div:first-child :is(address,.endereco,blockquote,.local-end){border-left:0;padding-left:0}
+#localizacao .local-acoes{max-width:none;width:100%;justify-content:center}
+#localizacao .local>div:first-child{justify-content:center}
 </style></head><body><svg width="0" height="0" style="position:absolute" aria-hidden="true"> <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M19.05 4.91A9.82 9.82 0 0 0 12.03 2C6.59 2 2.16 6.43 2.16 11.87c0 1.74.46 3.44 1.32 4.94L2.07 22l5.32-1.39a9.87 9.87 0 0 0 4.63 1.18h.01c5.44 0 9.87-4.43 9.87-9.87 0-2.64-1.03-5.12-2.85-7.01Zm-7.02 15.2h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.16.83.84-3.08-.2-.32a8.17 8.17 0 0 1-1.25-4.34c0-4.52 3.68-8.2 8.21-8.2 2.19 0 4.25.86 5.8 2.41a8.15 8.15 0 0 1 2.4 5.8c0 4.52-3.68 8.2-8.2 8.2Zm4.5-6.14c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.56.12-.16.25-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.23-1.46-1.37-1.71-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.42h-.48c-.16 0-.43.06-.66.31-.23.25-.86.84-.86 2.06 0 1.21.88 2.38 1 2.55.12.16 1.74 2.65 4.21 3.72.59.25 1.05.41 1.41.52.59.19 1.13.16 1.55.1.47-.07 1.46-.6 1.66-1.17.21-.58.21-1.07.14-1.17-.06-.1-.22-.16-.47-.29Z"/></symbol> <symbol id="i-seta" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M4 12h15m-5-5 5 5-5 5"/></symbol> <symbol id="i-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.3" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol> <symbol id="i-cal" viewBox="0 0 24 24"><rect x="4" y="5.5" width="16" height="14.5" rx="1" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M4 10h16M8.5 3.5v4m7-4v4" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol> <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor"/></symbol> </svg>
 <header class="topo" id="topo"><div class="wrap"><a class="marca" href="#inicio" aria-label="Dra. Amanda Gigliolly, início"><img src="images/logo-760.webp" width="760" height="443" alt="Dra. Amanda Gigliolly, cirurgiã-dentista, CRO-MA 10135" decoding="async" fetchpriority="high"></a></div></header>
 <main>
